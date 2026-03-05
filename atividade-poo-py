@@ -1,0 +1,35 @@
+#Criando uma classe música.
+class Musica():
+
+    #Criando uma função init.
+    def __init__(self, nome, genero, cantor):
+        #Iniciando e armazenando os atributos na palavra chave self.
+        self.nome = nome
+        self.genero = genero
+        self.cantor = cantor
+
+    #Criando um método ouvir
+    def ouvir(self):
+        return f"Você está ouvindo {self.genero}, {self.nome} de {self.cantor}"
+    
+    #Criando um método baixar
+    def baixar(self):
+        return f"Baixando {self.nome} de {self.cantor}"
+    
+#Criando três objetos e declarando os valores dos atributos.
+Musica1 = Musica("Sujeito de Sorte", "MPB", "Belchior")
+Musica2 = Musica("Melodias", "RAP", "YuutaMusic, BLK")
+Musica3 = Musica("Descubridor dos Sete Mares", "SOUL, MPB, Funk","Tim Maia")
+
+#Escrevendo os metodos de cada objeto no terminal.
+print(Musica1.ouvir())
+
+print(Musica2.ouvir())
+
+print(Musica3.ouvir())
+
+print(Musica1.baixar())
+
+print(Musica2.baixar())
+
+print(Musica3.baixar())
